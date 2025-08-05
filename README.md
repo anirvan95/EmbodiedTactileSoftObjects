@@ -10,7 +10,7 @@ This repository supports the paper "Embodied Tactile Perception of Soft Object P
 
 ## 📦 Dataset Access
 
-A representative subset of the dataset (≈2.3 GB) is available for public download:
+A representative subset of the dataset is available for public download:
 
 🔗 **[Download Subset (14 GB)](https://drive.google.com/file/d/1kAkIVdUE4aZ14MwaYkYG_7kUjKIVOQVl/view?usp=sharing)**
 
